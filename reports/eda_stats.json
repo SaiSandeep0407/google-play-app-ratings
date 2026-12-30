@@ -1,0 +1,251 @@
+{
+  "top_rated_rate_overall": 0.3112,
+  "category_top": [
+    {
+      "Category": "BOOKS_AND_REFERENCE",
+      "apps": 169,
+      "top_rated": 87,
+      "rate": 0.5148,
+      "mean_rating": 4.345
+    },
+    {
+      "Category": "HEALTH_AND_FITNESS",
+      "apps": 243,
+      "top_rated": 124,
+      "rate": 0.5103,
+      "mean_rating": 4.242
+    },
+    {
+      "Category": "PARENTING",
+      "apps": 50,
+      "top_rated": 23,
+      "rate": 0.46,
+      "mean_rating": 4.3
+    },
+    {
+      "Category": "ART_AND_DESIGN",
+      "apps": 61,
+      "top_rated": 26,
+      "rate": 0.4262,
+      "mean_rating": 4.3574
+    },
+    {
+      "Category": "PERSONALIZATION",
+      "apps": 298,
+      "top_rated": 119,
+      "rate": 0.3993,
+      "mean_rating": 4.3322
+    },
+    {
+      "Category": "EDUCATION",
+      "apps": 118,
+      "top_rated": 47,
+      "rate": 0.3983,
+      "mean_rating": 4.3644
+    },
+    {
+      "Category": "FOOD_AND_DRINK",
+      "apps": 94,
+      "top_rated": 37,
+      "rate": 0.3936,
+      "mean_rating": 4.1723
+    },
+    {
+      "Category": "MEDICAL",
+      "apps": 291,
+      "top_rated": 111,
+      "rate": 0.3814,
+      "mean_rating": 4.1701
+    },
+    {
+      "Category": "COMICS",
+      "apps": 54,
+      "top_rated": 20,
+      "rate": 0.3704,
+      "mean_rating": 4.1815
+    },
+    {
+      "Category": "AUTO_AND_VEHICLES",
+      "apps": 73,
+      "top_rated": 26,
+      "rate": 0.3562,
+      "mean_rating": 4.1904
+    }
+  ],
+  "category_bottom": [
+    {
+      "Category": "COMMUNICATION",
+      "apps": 256,
+      "top_rated": 44,
+      "rate": 0.1719,
+      "mean_rating": 4.1215
+    },
+    {
+      "Category": "ENTERTAINMENT",
+      "apps": 102,
+      "top_rated": 18,
+      "rate": 0.1765,
+      "mean_rating": 4.1353
+    },
+    {
+      "Category": "DATING",
+      "apps": 133,
+      "top_rated": 24,
+      "rate": 0.1805,
+      "mean_rating": 3.9805
+    },
+    {
+      "Category": "MAPS_AND_NAVIGATION",
+      "apps": 118,
+      "top_rated": 22,
+      "rate": 0.1864,
+      "mean_rating": 4.0364
+    },
+    {
+      "Category": "TRAVEL_AND_LOCAL",
+      "apps": 187,
+      "top_rated": 35,
+      "rate": 0.1872,
+      "mean_rating": 4.0695
+    },
+    {
+      "Category": "VIDEO_PLAYERS",
+      "apps": 148,
+      "top_rated": 32,
+      "rate": 0.2162,
+      "mean_rating": 4.0446
+    },
+    {
+      "Category": "LIBRARIES_AND_DEMO",
+      "apps": 64,
+      "top_rated": 15,
+      "rate": 0.2344,
+      "mean_rating": 4.1781
+    },
+    {
+      "Category": "TOOLS",
+      "apps": 719,
+      "top_rated": 169,
+      "rate": 0.235,
+      "mean_rating": 4.0399
+    },
+    {
+      "Category": "HOUSE_AND_HOME",
+      "apps": 62,
+      "top_rated": 16,
+      "rate": 0.2581,
+      "mean_rating": 4.15
+    },
+    {
+      "Category": "PHOTOGRAPHY",
+      "apps": 263,
+      "top_rated": 71,
+      "rate": 0.27,
+      "mean_rating": 4.1574
+    }
+  ],
+  "app_type": {
+    "Free": {
+      "rate": 0.3015,
+      "apps": 7593
+    },
+    "Paid": {
+      "rate": 0.4345,
+      "apps": 603
+    }
+  },
+  "content_rating": {
+    "Adults only 18+": {
+      "rate": 0.6667,
+      "apps": 3
+    },
+    "Everyone": {
+      "rate": 0.3172,
+      "apps": 6618
+    },
+    "Everyone 10+": {
+      "rate": 0.2885,
+      "apps": 305
+    },
+    "Mature 17+": {
+      "rate": 0.2437,
+      "apps": 357
+    },
+    "Teen": {
+      "rate": 0.3015,
+      "apps": 912
+    },
+    "Unrated": {
+      "rate": 0.0,
+      "apps": 1
+    }
+  },
+  "top_correlations": [
+    {
+      "feature": "name_len",
+      "corr": 0.0951
+    },
+    {
+      "feature": "name_words",
+      "corr": 0.0911
+    },
+    {
+      "feature": "min_android",
+      "corr": 0.0906
+    },
+    {
+      "feature": "price",
+      "corr": -0.0232
+    },
+    {
+      "feature": "name_digits",
+      "corr": 0.0121
+    },
+    {
+      "feature": "size_mb",
+      "corr": 0.0012
+    }
+  ],
+  "size_bins": {
+    "(0.0073, 4.9]": {
+      "rate": 0.2946,
+      "apps": 1772
+    },
+    "(4.9, 13.0]": {
+      "rate": 0.3384,
+      "apps": 1788
+    },
+    "(13.0, 31.0]": {
+      "rate": 0.3288,
+      "apps": 1755
+    },
+    "(31.0, 100.0]": {
+      "rate": 0.2897,
+      "apps": 1712
+    }
+  },
+  "name_len_bins": {
+    "<=10": {
+      "rate": 0.2778,
+      "apps": 1224
+    },
+    "11-20": {
+      "rate": 0.2843,
+      "apps": 2561
+    },
+    "21-30": {
+      "rate": 0.2957,
+      "apps": 2969
+    },
+    "31-45": {
+      "rate": 0.4084,
+      "apps": 808
+    },
+    ">45": {
+      "rate": 0.4338,
+      "apps": 634
+    }
+  },
+  "rows_train": 6556,
+  "rows_test": 1640
+}

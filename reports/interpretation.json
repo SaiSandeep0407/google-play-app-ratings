@@ -1,0 +1,360 @@
+{
+  "selected_permutation": [
+    {
+      "feature": "Category",
+      "importance_mean": 0.02476,
+      "importance_std": 0.0039
+    },
+    {
+      "feature": "min_android",
+      "importance_mean": 0.01733,
+      "importance_std": 0.00204
+    },
+    {
+      "feature": "name_len",
+      "importance_mean": 0.00975,
+      "importance_std": 0.00072
+    },
+    {
+      "feature": "size_mb",
+      "importance_mean": 0.00629,
+      "importance_std": 0.00045
+    },
+    {
+      "feature": "app_type",
+      "importance_mean": 0.00607,
+      "importance_std": 0.00165
+    },
+    {
+      "feature": "name_words",
+      "importance_mean": 0.00287,
+      "importance_std": 0.00029
+    },
+    {
+      "feature": "content_rating",
+      "importance_mean": 0.00271,
+      "importance_std": 0.0003
+    },
+    {
+      "feature": "price",
+      "importance_mean": 0.00261,
+      "importance_std": 0.00072
+    },
+    {
+      "feature": "name_digits",
+      "importance_mean": -0.0001,
+      "importance_std": 0.00047
+    }
+  ],
+  "shap_top10": [
+    {
+      "feature": "Category",
+      "mean_abs": 0.05464
+    },
+    {
+      "feature": "min_android",
+      "mean_abs": 0.02673
+    },
+    {
+      "feature": "name_len",
+      "mean_abs": 0.02393
+    },
+    {
+      "feature": "app_type",
+      "mean_abs": 0.01299
+    },
+    {
+      "feature": "size_mb",
+      "mean_abs": 0.01207
+    },
+    {
+      "feature": "name_words",
+      "mean_abs": 0.01038
+    },
+    {
+      "feature": "content_rating",
+      "mean_abs": 0.00669
+    },
+    {
+      "feature": "price",
+      "mean_abs": 0.00579
+    },
+    {
+      "feature": "name_digits",
+      "mean_abs": 0.00198
+    }
+  ],
+  "pdp": [
+    {
+      "feature": "min_android",
+      "x_min": 2.1,
+      "x_max": 5.0,
+      "p_min": 0.2355,
+      "p_max": 0.3345
+    },
+    {
+      "feature": "name_len",
+      "x_min": 5.98,
+      "x_max": 50.0,
+      "p_min": 0.2907,
+      "p_max": 0.3847
+    },
+    {
+      "feature": "size_mb",
+      "x_min": 0.69845703125,
+      "x_max": 90.0,
+      "p_min": 0.2953,
+      "p_max": 0.3367
+    }
+  ],
+  "lift_deciles": [
+    {
+      "decile": 1,
+      "apps": 164,
+      "mean_pred": 0.164,
+      "actual": 0.0732,
+      "lift": 0.235
+    },
+    {
+      "decile": 2,
+      "apps": 164,
+      "mean_pred": 0.2192,
+      "actual": 0.1646,
+      "lift": 0.529
+    },
+    {
+      "decile": 3,
+      "apps": 164,
+      "mean_pred": 0.2596,
+      "actual": 0.2378,
+      "lift": 0.765
+    },
+    {
+      "decile": 4,
+      "apps": 164,
+      "mean_pred": 0.2857,
+      "actual": 0.2134,
+      "lift": 0.686
+    },
+    {
+      "decile": 5,
+      "apps": 164,
+      "mean_pred": 0.3013,
+      "actual": 0.2744,
+      "lift": 0.882
+    },
+    {
+      "decile": 6,
+      "apps": 164,
+      "mean_pred": 0.316,
+      "actual": 0.3476,
+      "lift": 1.118
+    },
+    {
+      "decile": 7,
+      "apps": 164,
+      "mean_pred": 0.3347,
+      "actual": 0.3902,
+      "lift": 1.255
+    },
+    {
+      "decile": 8,
+      "apps": 164,
+      "mean_pred": 0.365,
+      "actual": 0.3963,
+      "lift": 1.275
+    },
+    {
+      "decile": 9,
+      "apps": 164,
+      "mean_pred": 0.4129,
+      "actual": 0.4634,
+      "lift": 1.49
+    },
+    {
+      "decile": 10,
+      "apps": 164,
+      "mean_pred": 0.4992,
+      "actual": 0.5488,
+      "lift": 1.765
+    }
+  ],
+  "category_top": [
+    {
+      "Category": "BOOKS_AND_REFERENCE",
+      "n": 44,
+      "actual_hits": 24,
+      "actual_rate": 0.5455,
+      "mean_pred": 0.4429,
+      "lift": 1.232
+    },
+    {
+      "Category": "HEALTH_AND_FITNESS",
+      "n": 49,
+      "actual_hits": 24,
+      "actual_rate": 0.4898,
+      "mean_pred": 0.4897,
+      "lift": 1.0
+    },
+    {
+      "Category": "EVENTS",
+      "n": 13,
+      "actual_hits": 6,
+      "actual_rate": 0.4615,
+      "mean_pred": 0.4294,
+      "lift": 1.075
+    },
+    {
+      "Category": "EDUCATION",
+      "n": 26,
+      "actual_hits": 12,
+      "actual_rate": 0.4615,
+      "mean_pred": 0.2931,
+      "lift": 1.575
+    },
+    {
+      "Category": "ART_AND_DESIGN",
+      "n": 11,
+      "actual_hits": 5,
+      "actual_rate": 0.4545,
+      "mean_pred": 0.3935,
+      "lift": 1.155
+    }
+  ],
+  "category_bottom": [
+    {
+      "Category": "MAPS_AND_NAVIGATION",
+      "n": 21,
+      "actual_hits": 4,
+      "actual_rate": 0.1905,
+      "mean_pred": 0.27,
+      "lift": 0.705
+    },
+    {
+      "Category": "LIBRARIES_AND_DEMO",
+      "n": 16,
+      "actual_hits": 3,
+      "actual_rate": 0.1875,
+      "mean_pred": 0.2141,
+      "lift": 0.876
+    },
+    {
+      "Category": "ENTERTAINMENT",
+      "n": 28,
+      "actual_hits": 5,
+      "actual_rate": 0.1786,
+      "mean_pred": 0.2628,
+      "lift": 0.679
+    },
+    {
+      "Category": "TRAVEL_AND_LOCAL",
+      "n": 36,
+      "actual_hits": 6,
+      "actual_rate": 0.1667,
+      "mean_pred": 0.2565,
+      "lift": 0.65
+    },
+    {
+      "Category": "COMMUNICATION",
+      "n": 48,
+      "actual_hits": 3,
+      "actual_rate": 0.0625,
+      "mean_pred": 0.2211,
+      "lift": 0.283
+    }
+  ],
+  "top_hit_apps": [
+    {
+      "app": "7 minute abs workout - Daily Ab Workout",
+      "Category": "HEALTH_AND_FITNESS",
+      "Rating": 4.8,
+      "price": 0.0,
+      "size_mb": 23.0,
+      "min_android": 4.1,
+      "pred": 0.6763
+    },
+    {
+      "app": "StrongLifts 5x5 Workout Gym Log & Personal Trainer",
+      "Category": "HEALTH_AND_FITNESS",
+      "Rating": 4.9,
+      "price": 0.0,
+      "size_mb": 10.0,
+      "min_android": NaN,
+      "pred": 0.6314
+    },
+    {
+      "app": "Keep Trainer - Workout Trainer & Fitness Coach",
+      "Category": "HEALTH_AND_FITNESS",
+      "Rating": 4.7,
+      "price": 0.0,
+      "size_mb": NaN,
+      "min_android": NaN,
+      "pred": 0.6258
+    },
+    {
+      "app": "Six Packs for Man\u2013Body Building with No Equipment",
+      "Category": "HEALTH_AND_FITNESS",
+      "Rating": 4.6,
+      "price": 0.0,
+      "size_mb": 7.1,
+      "min_android": 4.1,
+      "pred": 0.6253
+    },
+    {
+      "app": "AJ Gray Dark Icon Pack",
+      "Category": "PERSONALIZATION",
+      "Rating": 5.0,
+      "price": 0.99,
+      "size_mb": 35.0,
+      "min_android": 4.1,
+      "pred": 0.6118
+    }
+  ],
+  "top_miss_apps": [
+    {
+      "app": "Lullaby Add-on for Sleep as Android",
+      "Category": "HEALTH_AND_FITNESS",
+      "Rating": 3.9,
+      "price": 1.99,
+      "size_mb": 6.2,
+      "min_android": 4.0,
+      "pred": 0.6383
+    },
+    {
+      "app": "HD Widgets",
+      "Category": "PERSONALIZATION",
+      "Rating": 4.3,
+      "price": 0.99,
+      "size_mb": 26.0,
+      "min_android": 4.4,
+      "pred": 0.6238
+    },
+    {
+      "app": "Weight Loss Tracker - RecStyle",
+      "Category": "HEALTH_AND_FITNESS",
+      "Rating": 4.4,
+      "price": 0.0,
+      "size_mb": 5.7,
+      "min_android": 4.1,
+      "pred": 0.5871
+    },
+    {
+      "app": "Relax with Andrew Johnson Lite",
+      "Category": "HEALTH_AND_FITNESS",
+      "Rating": 4.3,
+      "price": 0.0,
+      "size_mb": NaN,
+      "min_android": NaN,
+      "pred": 0.5831
+    },
+    {
+      "app": "We're Working Out - Al Kavadlo",
+      "Category": "HEALTH_AND_FITNESS",
+      "Rating": 4.3,
+      "price": 0.0,
+      "size_mb": NaN,
+      "min_android": NaN,
+      "pred": 0.5808
+    }
+  ]
+}

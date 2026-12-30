@@ -1,0 +1,7 @@
+model,cv_log_loss,test_roc_auc,test_roc_auc_lo,test_roc_auc_hi,test_pr_auc,test_brier,test_log_loss
+Base rate (one number for every app),,0.5,,,0.311,0.2143,0.6199
+Random Forest,0.5958,0.6817,0.6544,0.7081,0.4655,0.1982,0.5811
+Extra Trees,0.5996,0.6676,0.6411,0.6915,0.4525,0.2014,0.5893
+Logistic Regression,0.6013,0.6524,0.6234,0.6791,0.4329,0.2024,0.5915
+Hist Gradient Boosting,0.6115,0.66,0.6318,0.689,0.4509,0.2003,0.5851
+Decision Tree,0.6425,0.6195,0.5896,0.6436,0.4037,0.2061,0.6012

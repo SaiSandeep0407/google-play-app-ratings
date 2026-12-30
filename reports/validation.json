@@ -1,0 +1,27 @@
+{
+  "rows": 8196,
+  "categories": 33,
+  "target": "top_rated",
+  "target_rule": "Rating >= 4.5",
+  "top_rated_rate_overall": 0.3112,
+  "top_rated_apps": 2551,
+  "split": "stratified random 80/20",
+  "train_rows": 6556,
+  "test_rows": 1640,
+  "train_top_rated_rate": 0.3113,
+  "test_top_rated_rate": 0.311,
+  "n_features": 9,
+  "num_features": [
+    "price",
+    "size_mb",
+    "min_android",
+    "name_len",
+    "name_words",
+    "name_digits"
+  ],
+  "cat_features": [
+    "Category",
+    "content_rating",
+    "app_type"
+  ]
+}

@@ -1,0 +1,10 @@
+feature,mean_abs
+Category,0.05464
+min_android,0.02673
+name_len,0.02393
+app_type,0.01299
+size_mb,0.01207
+name_words,0.01038
+content_rating,0.00669
+price,0.00579
+name_digits,0.00198
